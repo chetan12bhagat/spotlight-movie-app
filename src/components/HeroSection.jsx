@@ -41,10 +41,13 @@ const HeroSection = ({ movies, onPlay }) => {
                     transition={{ duration: 0.8 }}
                     className="absolute inset-0"
                 >
-                    <img
+                    <motion.img
                         src={`${IMAGE_BASE_URL_ORIGINAL}${movie.backdrop_path}`}
                         alt={movie.title}
                         className="w-full h-full object-cover"
+                        initial={{ scale: 1 }}
+                        animate={{ scale: 1.1 }}
+                        transition={{ duration: 10, ease: "linear" }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-r from-white/80 dark:from-black/80 via-white/40 dark:via-black/40 to-transparent" />
                     <div className="absolute inset-0 bg-gradient-to-t from-gray-100 dark:from-[#0f1014] via-transparent to-transparent" />

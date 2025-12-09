@@ -25,7 +25,7 @@ const Carousel = ({ title, movies, onPlay }) => {
                     <motion.div
                         key={movie.id}
                         className="relative min-w-[180px] md:min-w-[220px] h-[280px] md:h-[330px] rounded-[24px] overflow-hidden group cursor-pointer snap-start shadow-lg"
-                        whileHover={{ y: -10 }}
+                        whileHover={{ y: -10, scale: 1.02 }}
                         transition={{ duration: 0.3 }}
                         onClick={() => navigate(`/movie/${movie.id}`)}
                     >

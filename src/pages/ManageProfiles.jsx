@@ -20,8 +20,11 @@ const ManageProfiles = () => {
                                 alt={profile.name}
                                 className="w-full h-full object-cover rounded-md opacity-50 group-hover:opacity-100 transition-opacity"
                             />
-                            <div className="absolute inset-0 flex items-center justify-center">
-                                <div className="w-10 h-10 border-2 border-white rounded-full flex items-center justify-center">
+                            <div
+                                className="absolute inset-0 flex items-center justify-center cursor-pointer"
+                                onClick={() => navigate(`/edit-profile/${profile.id}`)}
+                            >
+                                <div className="w-10 h-10 border-2 border-white rounded-full flex items-center justify-center hover:bg-white/20 transition-colors">
                                     <FaEdit className="text-white" />
                                 </div>
                             </div>

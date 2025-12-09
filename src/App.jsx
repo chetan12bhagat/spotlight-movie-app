@@ -8,8 +8,10 @@ import MovieDetails from './pages/MovieDetails';
 import Profiles from './pages/Profiles';
 import AddProfile from './pages/AddProfile';
 import ManageProfiles from './pages/ManageProfiles';
+import EditProfile from './pages/EditProfile';
 import { useProfiles } from './hooks/useProfiles';
 import { Navigate } from 'react-router-dom';
+import BannerAd from './components/BannerAd';
 
 function App() {
   const [showSplash, setShowSplash] = useState(true);
@@ -28,10 +30,12 @@ function App() {
 
   return (
     <Router>
+      <BannerAd />
       <Routes>
         <Route path="/profiles" element={<Profiles />} />
         <Route path="/add-profile" element={<AddProfile />} />
         <Route path="/manage-profiles" element={<ManageProfiles />} />
+        <Route path="/edit-profile/:id" element={<EditProfile />} />
 
         <Route path="/" element={<ProtectedRoute><Home /></ProtectedRoute>} />
         <Route path="/watchlist" element={<ProtectedRoute><Watchlist /></ProtectedRoute>} />
